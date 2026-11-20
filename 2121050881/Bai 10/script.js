@@ -3,20 +3,20 @@ var danhSachvid = [
         id: 1,
         ten: "Anh không muốn nó dễ dàng",
         duongdananh: "",
-        duongdanYoutube: "https://www.youtube.com/embed/UWcLqTcYxoI?si=WO9e0XBsGvzFMmRB" 
-    }
+        duongdanYoutube: "https://www.youtube.com/embed/UWcLqTcYxoI?si=WO9e0XBsGvzFMmRB",
+    },
     {
         id: 2,
         ten: "Nhin ke thu cua t",
         duongdananh: "",
         duongdanYoutube: "https://www.youtube.com/embed/UWcLqTcYxoI?si=WO9e0XBsGvzFMmRB" 
-    }
+    },
     {
         id: 3,
         ten: "Anh không muốn nó dễ dàng",
         duongdananh: "",
         duongdanYoutube: "https://www.youtube.com/embed/UWcLqTcYxoI?si=WO9e0XBsGvzFMmRB" 
-    }
+    },
     {
         id: 4,
         ten: "Anh không muốn nó dễ dàng",
