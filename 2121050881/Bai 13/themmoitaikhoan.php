@@ -1,5 +1,4 @@
 <?php
-    include('connect');
     if(isset($_POST['tenDangNhap']) && 
         isset($_POST['matKhau']) &&
         isset($_POST['email']) &&

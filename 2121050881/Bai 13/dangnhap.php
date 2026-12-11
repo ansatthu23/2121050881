@@ -26,17 +26,19 @@
 </head>
 <body>
     <h1>Đăng nhập</h1>
-    <form action="dangnhap.php" method="POST">
+    <!-- GET: thông tin truyền lên đường dẫn -->
+    <!-- POST: không hiện ttin đường dẫn (dùng chỉ những ttin qtrong) -->
+    <form action = "" method ="POST">
         <div>
             <p>Tên đăng nhập</p>
-            <input name="tenDangNhap" type="text">
+            <input name ="tenDangNhap" type = "text">
         </div>
         <div>
             <p>Mật khẩu</p>
-            <input name="matKhau" type="password">
+            <input name ="matKhau" type = "password">
         </div>
         <div>
-           <button>Đăng nhập</button>
+            <button>Đăng nhập</button>
         </div>
     </form>
 </body>

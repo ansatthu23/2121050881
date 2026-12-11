@@ -31,11 +31,11 @@
             <th>Email</th>
             <th>Số điện thoại</th>
             <th>Chức năng</th>
-        </tr>
         <?php
+            include_once("connect.php");
             $sql = "select * from nguoi_dung";
             $ketQua = mysqli_query($conn, $sql);
-            while($row = mysqli_fetch_assoc($ketQua)){         
+            while($row = mysqli_fetch_assoc($ketQua)){
         ?>
         <tr>
             <td><?php echo $row['id'] ?></td>
@@ -43,7 +43,7 @@
             <td><?php echo $row['email'] ?></td>
             <td><?php echo $row['so_dien_thoai'] ?></td>
             <td>
-                <a href="#">Sửa</a>
+                <a class="xoa" href="index.php?trang=capnhattaikhoan&id=<?php echo $row['id'] ?>">Cập nhật</a>
                 <a class="xoa" href="index.php?trang=xoataikhoan&id=<?php echo $row['id'] ?>">Xóa</a>
             </td>
         </tr>
